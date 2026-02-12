@@ -33,7 +33,7 @@ export default function DashboardPage() {
     localStorage.removeItem("keycloak_token");
     localStorage.removeItem("keycloak_refresh_token");
     // Logout from Keycloak and redirect back to app
-    const logoutUrl = `http://app.localhost/login/realms/pallad/protocol/openid-connect/logout?post_logout_redirect_uri=${encodeURIComponent("http://app.localhost/")}&client_id=pallad-frontend`;
+    const logoutUrl = `http://app.localhost/login/realms/pallad/protocol/openid-connect/logout?post_logout_redirect_uri=${encodeURIComponent("http://app.localhost/dashboard")}&client_id=pallad-frontend`;
     window.location.href = logoutUrl;
   };
 

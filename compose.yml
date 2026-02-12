@@ -127,7 +127,7 @@ services:
       KC_HTTP_RELATIVE_PATH: /login
     command: ["start-dev", "--http-port=8080", "--import-realm"]
     ports:
-      - "8081:8080"
+      - "8200:8080"
     volumes:
       - ./infra/keycloak/realm:/opt/keycloak/data/import:ro
 
